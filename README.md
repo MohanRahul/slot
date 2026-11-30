@@ -28,6 +28,7 @@ Execute the program using runserver command.
 
 ## PROGRAM
 <html>
+    
     <head>
         <title>my website</title>
     </head>
@@ -134,6 +135,7 @@ Execute the program using runserver command.
     </body>
 </html>
 
+'''
 ## OUTPUT
 <img width="1600" height="941" alt="WhatsApp Image 2026-11-30 at 11 22 11 PM" src="https://github.com/user-attachments/assets/7480e050-2da0-4f47-a5ed-e2f755ea370a" />
 
